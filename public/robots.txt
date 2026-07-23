@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comunidadenovotempo.exemplo.com/sitemap.xml

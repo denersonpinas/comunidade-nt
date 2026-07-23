@@ -1,0 +1,8 @@
+@use "../abstracts" as *;
+
+.site-header {
+  border-bottom: 1px solid $color-border;
+
+  @include flex-center;
+  min-height: 64px;
+}
